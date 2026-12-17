@@ -1,0 +1,3 @@
+# Humans must review agent changes to governance files (Domain 6)
+/.github/        @uribrown-ms
+/docs/decisions/ @uribrown-ms
